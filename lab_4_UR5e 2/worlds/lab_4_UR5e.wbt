@@ -1,0 +1,86 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/fp_robotics/p-rob3/protos/P-Grip.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/Table.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/Can.proto"
+
+WorldInfo {
+  basicTimeStep 64
+}
+Viewpoint {
+  orientation -0.15412464345750526 -0.020664843407378695 0.9878352891682122 3.4049736252064777
+  position 1.9730609612310548 0.7210599521812948 1.2243440304901
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  rotation 1 0 0 0
+  floorSize 3 3
+  floorTileSize 1 1
+  wallHeight 0.01
+}
+Table {
+  translation -0.0580901 -0.71348 0
+  size 0.3 0.3 0.2
+  feetSize 0.02 0.02
+}
+Table {
+  translation -0.98809 0.24652 0
+  name "table(1)"
+  size 0.3 0.3 0.2
+  feetSize 0.02 0.02
+}
+Can {
+  hidden linearVelocity_0 -2.3872068753915e-05 -0.00043542805950890206 0.00022993142308738113
+  hidden angularVelocity_0 0.00046623733578266175 -0.00028085731208556065 -0.000511556963364331
+  translation -0.9688899056406088 0.2570232690842557 0.2635860020890758
+  rotation -0.05646128816554849 -0.04535032811111012 0.9973742881581125 2.0677337602091312
+}
+WoodenBox {
+  translation -0.8 -0.5 0.1
+  size 0.2 0.2 0.3
+}
+UR5e {
+  hidden position_0_0 1.4835277408719485
+  hidden rotation_1 0 0 1 1.4835277408719485
+  hidden position_1_0 -0.5584494947378841
+  hidden linearVelocity_1 2.0995772431511263e-06 1.6870726184543372e-05 1.2266759101128023e-05
+  hidden angularVelocity_1 8.830788074436973e-06 6.801454808651871e-07 -4.0424901236417446e-07
+  hidden rotation_2 0 1 0 1.012346505262116
+  hidden position_2_0 0.593428423589315
+  hidden linearVelocity_2 -6.363591132870118e-06 -9.44610414128883e-05 -7.668840626259219e-05
+  hidden angularVelocity_2 -4.162519513308168e-07 1.2783323723375371e-06 -2.8361916744675043e-06
+  hidden rotation_3 0 1 0 0.593428423589315
+  hidden position_3_0 -2.7953596032542057e-06
+  hidden linearVelocity_3 -2.334157277988901e-05 -0.0003190848025023849 -0.00017754721779351213
+  hidden angularVelocity_3 -3.6977324119110594e-07 1.9607987433767862e-06 -9.304506007903876e-06
+  hidden rotation_4 0 1 0 1.5707932046403963
+  hidden position_4_0 2.015745282714561e-06
+  hidden linearVelocity_4 -3.472586538409932e-05 -0.0004820080254145121 -0.00018468549960898745
+  hidden angularVelocity_4 -2.6037443499392825e-07 2.661576135903851e-06 -1.5527822351471033e-05
+  hidden rotation_5 0 0 1 2.0157917229040345e-06
+  hidden position_5_0 -2.0576243180640364e-06
+  hidden linearVelocity_5 -3.295161007134982e-05 -0.00046498766092351035 -0.00010359821097317486
+  hidden angularVelocity_5 1.0371052153035121e-05 2.259597488300903e-06 -3.79284278818928e-06
+  hidden rotation_6 0 -1 0 2.0576555899155888e-06
+  hidden linearVelocity_6 -3.0947353222650483e-05 -0.00044586911327562184 -3.815038000573745e-05
+  hidden angularVelocity_6 1.0888128057301636e-05 2.293408114133131e-06 -6.27647172159327e-06
+  hidden position_7_0 0.1643437261120323
+  hidden position_7_1 0.3016862791674708
+  hidden rotation_8 1 0 0 0.1786562738879692
+  hidden rotation_13 1.9937979273426694e-07 0.020655829459726927 0.9997866455945944 3.1415900301322304
+  translation -0.809919 -0.502607 0.25
+  rotation 1 0 0 4.07987e-06
+  controller "lab_4_UR5e"
+  toolSlot [
+    DEF GRIPPER P-Grip {
+    }
+  ]
+}

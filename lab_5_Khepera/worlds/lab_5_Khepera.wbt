@@ -1,0 +1,96 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/k-team/khepera4/protos/Khepera4.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.12740582209007967 0.984906631563171 0.11716093034983541 1.6696944276932086
+  position 0.9264207476395493 -0.2682725708749536 5.556753224638851
+}
+Pose {
+  translation 0.4 -0.8 0
+  children [
+    Shape {
+      geometry Box {
+        size 0.5 0.04 0.001
+      }
+    }
+  ]
+}
+Pose {
+  translation 0.89892 -0.8033 1.58416e-08
+  rotation -4.79488e-09 8.30498e-09 1 3.14159
+  children [
+    Shape {
+      geometry Box {
+        size 0.5 0.04 0.001
+      }
+    }
+  ]
+}
+Pose {
+  translation 0.598921 -1.0633 1.72832e-08
+  rotation 3.5101e-09 1.30998e-08 1 -1.5707953071795862
+  children [
+    Shape {
+      geometry Box {
+        size 0.5 0.04 0.001
+      }
+    }
+  ]
+}
+Pose {
+  translation 0.38892 -1.3133 1.94219e-08
+  rotation -4.79488e-09 8.30498e-09 1 3.14159
+  children [
+    Shape {
+      geometry Box {
+        size 0.5 0.04 0.001
+      }
+    }
+  ]
+}
+Pose {
+  translation 0.16892 -1.0733 1.33256e-08
+  rotation 1.30999e-08 -3.5101e-09 -1 -1.5707953071795862
+  children [
+    Shape {
+      geometry Box {
+        size 0.5 0.04 0.001
+      }
+    }
+  ]
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Khepera4 {
+  hidden position_0_0 1018.4691200715896
+  hidden position_0_1 1067.7715881119493
+  hidden linearVelocity_0 9.198303819392472e-11 -1.2704173822146187e-09 2.2225862621718754e-09
+  hidden angularVelocity_0 1.9223627513589942e-07 3.5409860529571287e-09 3.0685109017565105e-10
+  hidden rotation_1 0.42507134092195453 -0.42507131880808696 -0.7991424960878786 1.793156854802608
+  hidden linearVelocity_1 7.13510019533577e-11 -1.4903926423696974e-10 2.3633674572928138e-09
+  hidden angularVelocity_1 -2.920096409052098 3.5741504860397115e-09 3.0059013650884824e-10
+  hidden rotation_2 0.6364226334862343 -0.6364226453456573 -0.4358124000962824 2.3196063732459695
+  hidden linearVelocity_2 7.137085978203759e-11 -1.0816631267640487e-10 1.997451448686306e-09
+  hidden angularVelocity_2 -3.079902379454045 3.5747817393740925e-09 2.934706839102563e-10
+  translation 0.6415139707262553 0.6403275623846209 -0.00016059820723820714
+  rotation -0.0006257354235920323 0.0006257353587088689 -0.9999996084551436 -1.5707967183499134
+  controller "my_controller"
+}
+RectangleArena {
+  translation 0.42 -0.79 0
+  floorSize 3 3
+  floorTileSize 12 12
+  floorAppearance Parquetry {
+    type "chequered"
+    colorOverride 0 0 0
+  }
+}

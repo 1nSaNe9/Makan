@@ -1,0 +1,25 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/bitcraze/crazyflie/protos/Crazyflie.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.10488842334698521 0.2006694232522754 0.9740278236371807 0.9850678843062484
+  position -0.5801462203513787 -0.8617982053064793 0.4141023552175435
+}
+Background {
+  skyColor [
+    0.4 0.7 1
+  ]
+}
+RectangleArena {
+  floorSize 4 4
+}
+Crazyflie {
+  hidden linearVelocity_0 1.3173618131462092e-07 6.13162561406539e-08 -1.4779498411275558e-08
+  hidden angularVelocity_0 -6.517280024984436e-07 -1.1281220037932615e-06 2.9755661197511827e-07
+  translation 0.0794820480754185 3.508726474948177e-06 0.07799999424516955
+  rotation -0.01506236077834956 0.02567740020324897 -0.9995567999901681 2.5259365349104783e-06
+}
